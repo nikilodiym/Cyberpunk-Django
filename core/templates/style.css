@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+/* GRID BACKGROUND */
+.grid{
+position:fixed;
+inset:0;
+background-image:
+linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+background-size:40px 40px;
+z-index:-2;
+}
+
+/* NEON BACK */
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%, #ff00e633, transparent 40%),
+radial-gradient(circle at 80% 80%, #00f0ff33, transparent 40%);
+z-index:-3;
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+backdrop-filter:blur(15px);
+background:rgba(0,0,0,0.4);
+border-bottom:1px solid #00f0ff33;
+z-index:999;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 10px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00f0ff;
+text-shadow:0 0 10px #00f0ff;
+}
+
+/* BUTTONS */
+.btn{
+padding:12px 25px;
+border:1px solid #00f0ff;
+color:#00f0ff;
+text-decoration:none;
+transition:0.3s;
+display:inline-block;
+}
+
+.btn:hover{
+background:#00f0ff;
+color:black;
+box-shadow:0 0 20px #00f0ff;
+}
+
+/* GLASS CARD */
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+padding:30px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px #00f0ff33;
+}
+
+/* GLITCH */
+.glitch{
+position:relative;
+}
+
+.glitch::before,
+.glitch::after{
+content:attr(data-text);
+position:absolute;
+left:0;
+top:0;
+opacity:0.8;
+}
+
+.glitch::before{
+color:#ff00e6;
+transform:translate(-2px);
+}
+
+.glitch::after{
+color:#00f0ff;
+transform:translate(2px);
+}
+
+/* TERMINAL */
+.terminal{
+background:black;
+padding:20px;
+border:1px solid #00ff88;
+box-shadow:0 0 20px #00ff88;
+font-family:monospace;
+}
+
+/* ANIM */
+.fade-in{
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}

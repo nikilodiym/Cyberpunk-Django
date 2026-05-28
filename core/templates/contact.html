@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Contact | Cyberpunk Djanga{% endblock %}
+
+{% block content %}
+<section class="page-section reveal contact-grid">
+	<div>
+		<p class="eyebrow">CONTACT SYSTEM</p>
+		<h1 class="section-title glitch" data-text="CONTACT SYSTEM">CONTACT SYSTEM</h1>
+		<p class="lead narrow">
+			Send a signal to the network and we’ll get back to you. This form is styled to feel like
+			a futuristic input console.
+		</p>
+	</div>
+
+	<form class="card contact-form" action="#" method="post">
+		{% csrf_token %}
+		<label>
+			<span>Name</span>
+			<input type="text" name="name" placeholder="NAME">
+		</label>
+		<label>
+			<span>Email</span>
+			<input type="email" name="email" placeholder="EMAIL">
+		</label>
+		<label>
+			<span>Message</span>
+			<textarea name="message" placeholder="MESSAGE"></textarea>
+		</label>
+
+		<button class="btn" type="submit">SEND SIGNAL</button>
+	</form>
+</section>
+{% endblock %}

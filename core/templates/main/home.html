@@ -1,0 +1,202 @@
+{% extends "base.html" %}
+
+{% block title %}Home | Cyberpunk Djanga{% endblock %}
+
+{% block content %}
+<section class="hero">
+	<div class="hero-copy reveal">
+		<p class="eyebrow">NEURAL CONTROL INTERFACE</p>
+		<h1 class="glitch hero-title" data-text="CYBER FUTURE">CYBER FUTURE</h1>
+		<p class="lead">
+			Neural system online. Enter the network and explore a high-tech cyberpunk dashboard
+			built for speed, glow, and clarity.
+		</p>
+
+		<div class="action-row">
+			<a class="btn" href="/systems/">ENTER SYSTEM</a>
+			<a class="btn btn-secondary" href="/about/">ABOUT NETWORK</a>
+		</div>
+	</div>
+
+	<aside class="hero-panel reveal">
+		<div class="card stat-card">
+			<span class="stat-label">LIVE NODES</span>
+			<strong class="stat-number counter">240</strong>
+		</div>
+		<div class="card stat-card">
+			<span class="stat-label">SECURITY</span>
+			<strong class="stat-number">99%</strong>
+		</div>
+		<div class="card stat-card">
+			<span class="stat-label">SYNAPSE PING</span>
+			<strong class="stat-number">12ms</strong>
+		</div>
+	</aside>
+</section>
+
+<section class="section-grid">
+	<article class="card reveal">
+		<h2>Immersive UI</h2>
+		<p>Glowing gradients, glass panels, and bold typography for a strong futuristic feel.</p>
+	</article>
+	<article class="card reveal">
+		<h2>Responsive Layout</h2>
+		<p>Everything adapts cleanly to desktop and mobile so the pages stay usable everywhere.</p>
+	</article>
+	<article class="card reveal">
+		<h2>Functional Effects</h2>
+		<p>Animated counters, reveal-on-scroll, and a mobile menu provide real interaction.</p>
+	</article>
+</section>
+
+<section class="page-section holo-lab reveal">
+	<div class="holo-lab-copy">
+		<p class="eyebrow">INTERACTIVE SHOWCASE</p>
+		<h2 class="section-title">Drag the car or inspect the map</h2>
+		<p class="lead">
+			Switch between an original neon city map and a 3D cyber vehicle. The vehicle reacts to mouse drag,
+			and the map highlights districts with pulsing nodes.
+		</p>
+		<div class="holo-metrics">
+			<div>
+				<span>SYNC</span>
+				<strong>98.4%</strong>
+			</div>
+			<div>
+				<span>DRIFT</span>
+				<strong>0.18s</strong>
+			</div>
+			<div>
+				<span>VECTOR</span>
+				<strong>ALPHA</strong>
+			</div>
+		</div>
+		<div class="action-row holo-tabs" role="tablist" aria-label="Interactive showcase switcher">
+			<button class="btn" type="button" data-holo-tab="vehicle" aria-pressed="true">Vehicle</button>
+			<button class="btn btn-secondary" type="button" data-holo-tab="map" aria-pressed="false">Map</button>
+		</div>
+	</div>
+
+	<div class="holo-stage card" data-holo-stage>
+		<div class="stage-frame stage-frame-top"></div>
+		<div class="stage-frame stage-frame-right"></div>
+		<div class="stage-frame stage-frame-bottom"></div>
+		<div class="stage-frame stage-frame-left"></div>
+		<div class="stage-core"></div>
+		<div class="stage-pulse"></div>
+		<div class="stage-beam"></div>
+		<div class="stage-fog"></div>
+
+		<div class="holo-panel is-active" data-holo-panel="vehicle">
+			<div class="hud-corner hud-corner-tl"></div>
+			<div class="hud-corner hud-corner-tr"></div>
+			<div class="hud-corner hud-corner-bl"></div>
+			<div class="hud-corner hud-corner-br"></div>
+			<div class="hud-readout hud-readout-left">AERODYNAMIC // ACTIVE</div>
+			<div class="hud-readout hud-readout-right">TRACTION // 0.94</div>
+			<div class="vehicle-shell" data-vehicle>
+				<div class="vehicle-glow"></div>
+				<div class="vehicle-ambient ambient-a"></div>
+				<div class="vehicle-ambient ambient-b"></div>
+				<div class="vehicle-ambient ambient-c"></div>
+				<div class="vehicle-ambient ambient-d"></div>
+				<div class="vehicle-body">
+					<div class="vehicle-shadow"></div>
+					<div class="vehicle-rim-radial"></div>
+					<div class="vehicle-floor-shadow"></div>
+					<div class="vehicle-body-shell"></div>
+					<div class="vehicle-side-panel side-panel-left"></div>
+					<div class="vehicle-side-panel side-panel-right"></div>
+					<div class="vehicle-top"></div>
+					<div class="vehicle-cabin"></div>
+					<div class="vehicle-window window-front"></div>
+					<div class="vehicle-window window-rear"></div>
+					<div class="vehicle-hood"></div>
+					<div class="vehicle-front"></div>
+					<div class="vehicle-back"></div>
+					<div class="vehicle-spoiler"></div>
+					<div class="vehicle-vent vent-left"></div>
+					<div class="vehicle-vent vent-right"></div>
+					<div class="vehicle-door-line door-a"></div>
+					<div class="vehicle-door-line door-b"></div>
+					<div class="vehicle-strip strip-top"></div>
+					<div class="vehicle-strip strip-mid"></div>
+					<div class="vehicle-strip strip-bottom"></div>
+					<div class="vehicle-brake brake-a"></div>
+					<div class="vehicle-brake brake-b"></div>
+					<div class="vehicle-wheel wheel-left"></div>
+					<div class="vehicle-wheel wheel-right"></div>
+					<div class="wheel-core wheel-core-left"></div>
+					<div class="wheel-core wheel-core-right"></div>
+					<div class="wheel-spoke spoke-1"></div>
+					<div class="wheel-spoke spoke-2"></div>
+					<div class="wheel-spoke spoke-3"></div>
+					<div class="wheel-spoke spoke-4"></div>
+					<div class="vehicle-light light-left"></div>
+					<div class="vehicle-light light-right"></div>
+					<div class="vehicle-exhaust exhaust-left"></div>
+					<div class="vehicle-exhaust exhaust-right"></div>
+					<div class="vehicle-reflection reflection-a"></div>
+					<div class="vehicle-reflection reflection-b"></div>
+				</div>
+			</div>
+			<p class="holo-caption">Drag left or right to rotate the car.</p>
+		</div>
+
+		<div class="holo-panel" data-holo-panel="map">
+			<div class="hud-corner hud-corner-tl"></div>
+			<div class="hud-corner hud-corner-tr"></div>
+			<div class="hud-corner hud-corner-bl"></div>
+			<div class="hud-corner hud-corner-br"></div>
+			<div class="hud-readout hud-readout-left">CITY GRID // LIVE</div>
+			<div class="hud-readout hud-readout-right">ELEVATION // 318M</div>
+			<div class="city-map">
+				<div class="map-scan"></div>
+				<div class="map-grid"></div>
+				<div class="map-radar"></div>
+				<div class="map-orbit orbit-a"></div>
+				<div class="map-orbit orbit-b"></div>
+				<div class="map-orbit orbit-c"></div>
+				<div class="map-road road-1"></div>
+				<div class="map-road road-2"></div>
+				<div class="map-road road-3"></div>
+				<div class="map-road road-4"></div>
+				<div class="map-building building-1"></div>
+				<div class="map-building building-2"></div>
+				<div class="map-building building-3"></div>
+				<div class="map-building building-4"></div>
+				<div class="map-building building-5"></div>
+				<div class="map-region region-north"></div>
+				<div class="map-region region-center"></div>
+				<div class="map-region region-south"></div>
+				<div class="map-water"></div>
+				<div class="map-highway highway-a"></div>
+				<div class="map-highway highway-b"></div>
+				<span class="map-node n1"></span>
+				<span class="map-node n2"></span>
+				<span class="map-node n3"></span>
+				<span class="map-node n4"></span>
+				<span class="map-node n5"></span>
+				<span class="map-node n6"></span>
+				<span class="map-node n7"></span>
+				<div class="map-route route-1"></div>
+				<div class="map-route route-2"></div>
+				<div class="map-route route-3"></div>
+				<div class="map-route route-4"></div>
+				<div class="map-route route-5"></div>
+				<div class="map-label label-a">NEON DOWNTOWN</div>
+				<div class="map-label label-b">DATA HARBOR</div>
+				<div class="map-label label-c">AURORA DISTRICT</div>
+				<div class="map-label label-d">ECLIPSE GRID</div>
+				<div class="map-label label-e">HYPER LOOP</div>
+				<div class="map-legend">
+					<span><i></i> Transit</span>
+					<span><i></i> Safe zone</span>
+					<span><i></i> Heat route</span>
+				</div>
+			</div>
+			<p class="holo-caption">An original cyber city map with live glowing nodes.</p>
+		</div>
+	</div>
+</section>
+{% endblock %}

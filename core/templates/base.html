@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Cyberpunk Djanga{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <div class="grid"></div>
+
+    <header class="site-header">
+        <a class="brand" href="/">CYBER-X</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle>
+            ☰
+        </button>
+        <nav class="site-nav" data-nav>
+            <a href="/" {% if request.path == '/' %}class="is-active"{% endif %}>Home</a>
+            <a href="/about/" {% if request.path == '/about/' %}class="is-active"{% endif %}>About</a>
+            <a href="/systems/" {% if request.path == '/systems/' %}class="is-active"{% endif %}>Systems</a>
+            <a href="/stats/" {% if request.path == '/stats/' %}class="is-active"{% endif %}>Stats</a>
+            <a href="/contact/" {% if request.path == '/contact/' %}class="is-active"{% endif %}>Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <p>CYBER-X NETWORK // FUTURE INTERFACE</p>
+    </footer>
+
+    <script src="{% static 'js/script.js' %}"></script>
+    {% block extra_scripts %}{% endblock %}
+</body>
+</html>
+

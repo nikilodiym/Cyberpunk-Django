@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}Systems | Cyberpunk Djanga{% endblock %}
+
+{% block content %}
+<section class="page-section reveal">
+	<p class="eyebrow">SYSTEM TERMINAL</p>
+	<h1 class="section-title glitch" data-text="SYSTEM TERMINAL">SYSTEM TERMINAL</h1>
+	<p class="lead narrow">A live dashboard view with animated status output and performance tiles.</p>
+</section>
+
+<section class="system-layout">
+	<div class="terminal reveal">
+		<div class="terminal-text"></div>
+	</div>
+
+	<div class="stack reveal">
+		<article class="card">
+			<h2>Neural Core</h2>
+			<p>Central orchestration layer for data flow, automation, and UI response.</p>
+		</article>
+		<article class="card">
+			<h2>Signal Mesh</h2>
+			<p>Distributed routing and rapid signal exchange across the entire network.</p>
+		</article>
+		<article class="card">
+			<h2>Security Shell</h2>
+			<p>Protective wrapper that keeps the interface and sessions stable under load.</p>
+		</article>
+	</div>
+</section>
+{% endblock %}
